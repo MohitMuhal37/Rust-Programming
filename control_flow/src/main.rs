@@ -21,4 +21,12 @@ fn main() {
     } else {
         println!("Number is not divisible by 4, 7, 2");
     }
+
+    // using if in a let Statement
+    let condition = true;
+    let value = if condition {
+        println!("condition is true");
+    } else {
+        println!("condition is false");
+    };
 }
