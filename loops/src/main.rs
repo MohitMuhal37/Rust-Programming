@@ -34,7 +34,7 @@ fn main() {
         println!("Value is = {} ",arr[index]);
         index += 1;
     }
-    
+    println!();
     for element in arr.iter() {
          println!("Value is = {} ",element);
     }
