@@ -1,3 +1,23 @@
 fn main() {
-    println!("Hello, world!");
+    // Signed Integers in Rust
+    let a = 45;
+    println!("The value of a is = {} ",a);
+    let b: i8 = 123;
+    let c: i16 = -3467; 
+    let d: i32 = -367; 
+    let e: i64 = 60977; 
+    println!("The value of b is = {} " ,b);
+    println!("The value of c is = {} " ,c);
+    println!("The value of d is = {} " ,d);
+    println!("The value of e is = {} " ,e);
+    println!();
+    // unsigned Integer in rust
+    let f: u8 = 23;
+    let g: u16 = 564;
+    let h: u32 = 234564;
+    let i: u64 = 456434564;
+    println!("The value of f is = {} ",f);
+    println!("The value of g is = {} ",g);
+    println!("The value of h is = {} ",h);
+    println!("The value of i is = {} ",i);
 }
