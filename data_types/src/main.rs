@@ -48,6 +48,7 @@ fn main() {
     println!("the value of lk is = {} ",lk);
 
     tuples();
+    arr();
 }
 
 fn tuples() {
@@ -55,4 +56,9 @@ fn tuples() {
     let (_a,b,_c) = x;
     println!("the value of tuple is = {} ",b.floor()); 
     println!("the value of tuple is = {} ",b); 
+}
+
+fn arr() {
+    let a: [i32; 6]  = [1,2,3,4,5,6];
+    println!("{} ",a[4]); 
 }
