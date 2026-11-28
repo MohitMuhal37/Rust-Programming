@@ -75,6 +75,7 @@ fn block_scope() {
     let x: i32 = {
         let a: i32 = 5;
         a + 90
+        // x = x+34
     };
     println!("The value of x is = {} ",x);
     println!("{} ", a);
