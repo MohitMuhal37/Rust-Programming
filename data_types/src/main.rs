@@ -49,6 +49,8 @@ fn main() {
 
     tuples();
     arr();
+    let fn_value: i32 = param_fn(10, 20);
+    println!("The value of Function is = {} ",fn_value);
 }
 
 fn tuples() {
@@ -61,4 +63,8 @@ fn tuples() {
 fn arr() {
     let a: [i32; 6]  = [1,2,3,4,5,6];
     println!("{} ",a[4]); 
+}
+
+fn param_fn(x: i32, y: i32) -> i32 {
+        x+y
 }
