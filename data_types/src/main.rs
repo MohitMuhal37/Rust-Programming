@@ -38,4 +38,8 @@ fn main() {
     let fals: bool = false;
     println!("The value of t is = {} ",t);
     println!("The value of false is = {} ",fals);
+
+    // character type
+    let char: char = '\u{1F647}';
+    println!("the value of char is = {}, ",char);
 }
