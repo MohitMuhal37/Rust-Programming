@@ -28,4 +28,14 @@ fn main() {
     let _j: u8 = b'A';
     let j: u8   = 109u8;
     println!("The value of j is = {} ",j);
+
+    // floating points
+    let k: f32 = 345.10679899;
+    println!("The value of k is = {} ",k);
+
+    // booleans 
+    let t: bool = true;
+    let fals: bool = false;
+    println!("The value of t is = {} ",t);
+    println!("The value of false is = {} ",fals);
 }
