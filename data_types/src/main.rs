@@ -22,6 +22,10 @@ fn main() {
     println!("The value of i is = {} ",i);
 
     // writing integer literal in any form
-    let j: i32 = 98__222;
+    let _j: i32 = 98__222;
+    let _j: i32 = 0xff;
+    let _j: i32 = 0o76;
+    let _j: u8 = b'A';
+    let j: u8   = 109u8;
     println!("The value of j is = {} ",j);
 }
