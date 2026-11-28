@@ -53,5 +53,6 @@ fn main() {
 fn tuples() {
     let x: (i32, f64, u16) = (-34532, 3.5, 546);
     let (_a,b,_c) = x;
+    println!("the value of tuple is = {} ",b.floor()); 
     println!("the value of tuple is = {} ",b); 
 }
