@@ -16,4 +16,8 @@ fn main() {
     println!("The value of y is = {} ",y);
     let y = y * 7;
     println!("The value of y is = {} ",y);
+
+    let space = "     ";
+    let space = space.len();
+    println!("The value of space is = {} ",space);
 }
