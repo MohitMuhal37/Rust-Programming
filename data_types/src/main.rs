@@ -42,4 +42,8 @@ fn main() {
     // character type
     let char: char = '\u{1F647}';
     println!("the value of char is = {}, ",char);
+
+    let kl: i16 = -129;
+    let lk: i8 = kl as i8;
+    println!("the value of lk is = {} ",lk);
 }
