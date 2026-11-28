@@ -51,6 +51,7 @@ fn main() {
     arr();
     let fn_value: i32 = param_fn(10, 20);
     println!("The value of Function is = {} ",fn_value);
+    block_scope();
 }
 
 fn tuples() {
@@ -67,4 +68,14 @@ fn arr() {
 
 fn param_fn(x: i32, y: i32) -> i32 {
         x+y
+}
+
+fn block_scope() {
+    let a: i32 = 98;
+    let x: i32 = {
+        let a: i32 = 5;
+        a + 90
+    };
+    println!("The value of x is = {} ",x);
+    println!("{} ", a);
 }
