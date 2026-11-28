@@ -27,4 +27,15 @@ fn main() {
         println!(" {} ", start * 2);
         start += 1;
     }
+
+    let arr = [10,2,3,4,5];
+    let mut index = 0;
+    while index < 5 {
+        println!("Value is = {} ",arr[index]);
+        index += 1;
+    }
+    
+    for element in arr.iter() {
+         println!("Value is = {} ",element);
+    }
 }
