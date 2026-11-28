@@ -20,4 +20,8 @@ fn main() {
     println!("The value of g is = {} ",g);
     println!("The value of h is = {} ",h);
     println!("The value of i is = {} ",i);
+
+    // writing integer literal in any form
+    let j: i32 = 98__222;
+    println!("The value of j is = {} ",j);
 }
