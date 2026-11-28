@@ -39,7 +39,8 @@ fn main() {
          println!("Value is = {} ",element);
     }
     println!();
-     for element in arr.rev() {
-         println!("Value is = {} ",element);
+    for number in (1..11).rev() {
+        println!("{}", number);
     }
+
 }
