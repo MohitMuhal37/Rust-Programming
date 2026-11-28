@@ -38,4 +38,8 @@ fn main() {
     for element in arr.iter() {
          println!("Value is = {} ",element);
     }
+    println!();
+     for element in arr.rev() {
+         println!("Value is = {} ",element);
+    }
 }
