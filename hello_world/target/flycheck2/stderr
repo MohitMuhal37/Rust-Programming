@@ -1,2 +1,4 @@
-    Checking hello_world v0.1.0 (C:\Users\HP\OneDrive\Desktop\Rust_Programming\hello_world)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.14s
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.06s
