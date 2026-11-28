@@ -25,8 +25,9 @@ fn main() {
     // using if in a let Statement
     let condition = true;
     let value = if condition {
-        println!("condition is true");
+        8
     } else {
-        println!("condition is false");
+        9
     };
+    println!("The Value of this number is = {} ",value);
 }
