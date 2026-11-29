@@ -13,4 +13,10 @@ fn main() {
     println!("The value of x is = {}",x);
         // println!("The value of str is = {} ",str1);
         // println!("The value of str is = {} ",str2);
+
+        {
+            let str = String::from("Hello Mohit");
+            let str1 = str.clone();
+            println!("str = {} , str1 = {} ",str,str1);
+        }
 }
