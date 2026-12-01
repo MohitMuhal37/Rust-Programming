@@ -1,3 +1,4 @@
+# [derive(Debug)]
 struct Rectangle {
     width : u32,
     height : u32,
@@ -18,6 +19,7 @@ fn main() {
      };
     
      println!("The area of rectangle is = {} ",rcts(&rectangl));
+     println!("The area of rectangle is = {:#?} ",rectangl);
 
 }
 
