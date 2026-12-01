@@ -14,5 +14,9 @@ fn main() {
         account  : 1,
         active   : true,
       };
-      println!("{}",user.username);
+      
+      println!("UserName is = {} ",user.username);
+      println!("Email is = {} ",user.email);
+      println!("Account is = {} ",user.account);
+      println!("Account active = {} ",user.active);
 }
