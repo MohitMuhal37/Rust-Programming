@@ -21,10 +21,19 @@ fn main() {
       println!("Account active = {} ",user.active);
 
 
-      let user1 = build_user(String::from("mohitmuhal@15122003"), String::from("Max"),user.account);
-       println!("UserName is = {} ",user1.username);
-       println!("Account active is = {} ",user1.active);
-       println!("Account = {} ",user1.account);
+      let user1 = User {
+        username : String::from("Max"),
+        email    : String::from("Rohitmuhal@11092001@gmail.com"),
+        ..user
+      };
+
+      println!("UserName is = {} ",user1.username);
+      println!("Account active is = {} ",user1.active);
+
+      let user2 = build_user(String::from("mohitmuhal@15122003"), String::from("Max"),user.account);
+       println!("UserName is = {} ",user2.username);
+       println!("Account active is = {} ",user2.active);
+       println!("Account = {} ",user2.account);
 }
 
 fn build_user(email: String, username: String,account:u64) -> User {
