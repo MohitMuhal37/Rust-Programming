@@ -26,6 +26,13 @@ struct WriteMessage((String));
 #[derive(Debug)]
 struct ChangeColor(i32,i32,i32);
 
+
+// using Options
+enum Option<T> {
+    Some(T),
+    None,
+}
+
 fn main() {
     let four = IpAddrKind::V4(String::from("127.0.0.1"));
     let six = IpAddrKind::V6(String::from("::1"));
@@ -44,6 +51,14 @@ fn main() {
     let colors = ChangeColor (23,32,55);
     println!("I am Writting {:?}",colors);
 
+    // Using Options
+    let some_number = Some(45);
+    let absent_number: Option<i32> = Option::None;
+
+    match some_number {
+        Some(v) => println!("Got {} ",v),
+        None => println!("No value"),
+    }
     // let home = IpAddr {
     //     kind : IpAddrKind::V4,
     //     address : String::from("I am Ip adress 4"),
