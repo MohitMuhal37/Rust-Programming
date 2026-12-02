@@ -34,7 +34,6 @@ enum Option<T> {
     Some(T),
     None,
 }
-
 enum Currency {
     Coin,
     Rupee,
