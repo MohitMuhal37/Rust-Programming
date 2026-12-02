@@ -1,3 +1,5 @@
+use crate::Currency::Coin;
+
 #[derive(Debug)]
 enum IpAddrKind {
     V4(String),
@@ -31,6 +33,13 @@ struct ChangeColor(i32,i32,i32);
 enum Option<T> {
     Some(T),
     None,
+}
+
+enum Currency {
+    Coin,
+    Rupee,
+    Nickle,
+    Vals,
 }
 
 fn main() {
@@ -71,4 +80,16 @@ fn main() {
     //     address : String::from("I am Ip adress ::1"),
     // };
     // println!("Type of adress is {} ",loop_back.address);
+
+    println!("{}",matching(Coin));
+}
+
+// match for enums
+fn matching (coin: Currency) -> u32{
+    match coin{
+        Currency::Coin => 1,
+        Currency::Nickle => 5,
+        Currency::Rupee => 45,
+        Currency::Vals => 34,
+    }
 }
