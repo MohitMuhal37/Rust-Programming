@@ -1,4 +1,4 @@
-fn connect() {
-
+pub fn connect() {
+    println!("Hello Mohit");
 } 
 mod server;
