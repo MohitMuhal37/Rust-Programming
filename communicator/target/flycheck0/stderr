@@ -1,4 +1,4 @@
-    Blocking waiting for file lock on package cache
-    Blocking waiting for file lock on package cache
     Checking communicator v0.1.0 (C:\Users\HP\OneDrive\Desktop\Rust_Programming\communicator)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.67s
+error: could not compile `communicator` (bin "communicator") due to 1 previous error
+warning: build failed, waiting for other jobs to finish...
+error: could not compile `communicator` (bin "communicator" test) due to 1 previous error
