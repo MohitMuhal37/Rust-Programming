@@ -1,2 +1,5 @@
-    Checking communicator v0.1.0 (C:\Users\HP\OneDrive\Desktop\Rust_Programming\communicator)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.26s
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Blocking waiting for file lock on package cache
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.24s
