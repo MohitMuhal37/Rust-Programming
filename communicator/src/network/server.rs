@@ -1,4 +1,4 @@
-#[allow(dead_code)]
-fn connect() {
-
+// #[allow(dead_code)]
+pub fn connect() {
+    println!("Hi i am connected... -> ");
 }
