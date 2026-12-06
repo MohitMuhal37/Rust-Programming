@@ -11,5 +11,8 @@ pub mod a {
 }
 fn main() {
     communicator::network::server::connect();
+    communicator::client::connect();
     a::series::of::nested();
+    let bc = communicator::multiply::mul(20, 4);
+    println!("{}",bc);
 }
