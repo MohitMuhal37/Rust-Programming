@@ -1,3 +1,10 @@
 fn main() {
-    println!("Hello, world!");
+   let vector = vec![1,2,3,4,5,6,7];
+   println!("{}",vector[0]);
+   println!();
+
+//    loop threw on a vector
+    for i in vector{
+        println!("{}",i);
+    }
 }
