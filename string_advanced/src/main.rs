@@ -18,5 +18,10 @@ fn main() {
     let _hello = String::from("Здравствуйте");
     let _hello = String::from("Hola");
 
-
+    for c in "max".chars() {
+        println!("{}",c);
+    }
+    for c in "maxz".bytes() {
+        println!("{}",c);
+    }
 }
