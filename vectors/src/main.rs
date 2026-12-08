@@ -20,4 +20,15 @@ fn main() {
         Some(val) => println!("Found value is = {}",val),
         None => println!("Found Nothing"),
     }
+
+    for i in &vector {
+        // println!("{}",i);
+    }
+
+    // mutable
+    let mut v = vec![10,34,655];
+    for i in &mut  v{
+        *i+=10;
+        print!("{}, ",i);
+    }
 }
