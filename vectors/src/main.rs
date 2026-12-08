@@ -4,7 +4,10 @@ fn main() {
    println!();
 
 //    loop threw on a vector
-    for i in vector{
-        println!("{}",i);
-    }
+    // for i in vector{
+    //     println!("{}",i);
+    // }
+
+    let third: &i32 = &vector[2];
+    println!("{}",third);
 }
