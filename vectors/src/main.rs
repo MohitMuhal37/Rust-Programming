@@ -1,3 +1,5 @@
+use std::vec;
+
 fn main() {
    let vector = vec![1,2,3,4,5,6,7];
    println!("{}",vector[0]);
@@ -10,6 +12,9 @@ fn main() {
 
     let third: &i32 = &vector[2];
     println!("{}",third);
+
+    let third: Option<&i32> = vector.get(50);
+    println!("{:?}",third);
 
     match vector.get(3) {
         Some(val) => println!("Found value is = {}",val),
