@@ -10,4 +10,9 @@ fn main() {
 
     let third: &i32 = &vector[2];
     println!("{}",third);
+
+    match vector.get(3) {
+        Some(val) => println!("Found value is = {}",val),
+        None => println!("Found Nothing"),
+    }
 }
