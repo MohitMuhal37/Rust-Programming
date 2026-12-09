@@ -1,3 +1,3 @@
 fn main() {
-    println!("Hello, world!");
+    panic!("There is an fatal error");
 }
