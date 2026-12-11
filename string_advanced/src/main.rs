@@ -10,7 +10,9 @@ fn main() {
     let _hello = String::from("Hello");
     let _hello = String::from("וםֹלָׁש");
     let hello = String::from("नमस्ते");
-        println!("{} ",hello);
+    for h in hello.chars() {
+             println!("hello = {h}");
+    }
     let _hello = String::from("こんにちは");
     let _hello = String::from("안녕하세요");
     let _hello = String::from("你好");
